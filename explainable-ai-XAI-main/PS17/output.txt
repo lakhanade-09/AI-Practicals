@@ -1,0 +1,7 @@
+State 0 Red
+State 1 Green
+State 2 Blue
+State 3 Red
+State 4 Green
+State 5 Red
+State 6 Green

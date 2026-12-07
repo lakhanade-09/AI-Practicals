@@ -1,0 +1,3 @@
+BFS visits 0 1 3 2 4 | explored 5 | route 0 3 4 | edges 2
+DFS visits 0 1 2 4 | explored 4 | route 0 1 2 4 | edges 3
+Unreachable 5

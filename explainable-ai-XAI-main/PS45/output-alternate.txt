@@ -1,0 +1,4 @@
+Initial
+Route 1 2 3 | cost 4 delay 2
+Best found
+Route 1 3 | cost 2 delay 1

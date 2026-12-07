@@ -1,0 +1,5 @@
+AI day 1 slot 1
+CN day 1 slot 1
+DBMS day 1 slot 1
+OS day 1 slot 1
+ML day 1 slot 1

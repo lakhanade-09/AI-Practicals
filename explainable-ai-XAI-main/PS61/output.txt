@@ -1,0 +1,5 @@
+AI slot 1 room 1
+CN slot 2 room 1
+DBMS slot 2 room 2
+OS slot 1 room 2
+ML slot 1 room 3

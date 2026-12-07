@@ -1,0 +1,44 @@
+Initial
+Task 0 -> VM 2
+Task 1 -> VM 8
+Task 2 -> VM 4
+Task 3 -> VM 2
+Task 4 -> VM 7
+Task 5 -> VM 3
+Task 6 -> VM 6
+Task 7 -> VM 2
+Task 8 -> VM 1
+Task 9 -> VM 5
+Task 10 -> VM 5
+Task 11 -> VM 3
+Task 12 -> VM 2
+Task 13 -> VM 0
+Task 14 -> VM 8
+Task 15 -> VM 4
+Task 16 -> VM 3
+Task 17 -> VM 5
+Task 18 -> VM 4
+Task 19 -> VM 7
+Active 9 | CPU 46.3% RAM 46.3% (active pool) | imbalance 216 | overload 0
+Best found
+Task 0 -> VM 7
+Task 1 -> VM 0
+Task 2 -> VM 8
+Task 3 -> VM 2
+Task 4 -> VM 1
+Task 5 -> VM 1
+Task 6 -> VM 4
+Task 7 -> VM 0
+Task 8 -> VM 7
+Task 9 -> VM 5
+Task 10 -> VM 3
+Task 11 -> VM 8
+Task 12 -> VM 7
+Task 13 -> VM 6
+Task 14 -> VM 6
+Task 15 -> VM 7
+Task 16 -> VM 4
+Task 17 -> VM 2
+Task 18 -> VM 9
+Task 19 -> VM 5
+Active 10 | CPU 41.7% RAM 41.7% (active pool) | imbalance 40 | overload 0

@@ -1,0 +1,14 @@
+Initial
+No feasible three-class split found
+Best found
+Thresholds 40 130 variance 11110.23
+Original
+  0   0   0   0
+  0 128 128 128
+128 128 255 255
+255 255 255 255
+Segmented
+  0   0   0   0
+  0   1   1   1
+  1   1   2   2
+  2   2   2   2

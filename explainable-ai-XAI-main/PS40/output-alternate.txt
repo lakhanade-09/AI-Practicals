@@ -1,0 +1,16 @@
+Initial
+Product 0 machine 0
+Product 1 machine 1
+Product 2 machine 1
+Product 3 machine 1
+Product 4 machine 0
+Product 5 machine 1
+Cost 6 makespan 4 overtime 0
+Best found
+Product 0 machine 0
+Product 1 machine 1
+Product 2 machine 2
+Product 3 machine 0
+Product 4 machine 2
+Product 5 machine 1
+Cost 6 makespan 2 overtime 0

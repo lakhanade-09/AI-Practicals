@@ -1,0 +1,5 @@
+Register patient
+Perform examination
+Allocate bed
+Confirm admission
+Goal achieved

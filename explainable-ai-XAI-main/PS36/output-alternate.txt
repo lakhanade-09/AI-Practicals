@@ -1,0 +1,24 @@
+Initial
+EV 0: depot 13 22 5 depot | energy 7
+EV 1: depot 14 19 7 depot | energy 7
+EV 2: depot 15 30 1 depot | energy 7
+EV 3: depot 20 11 9 depot | energy 7
+EV 4: depot 16 23 25 depot | energy 7
+EV 5: depot 26 2 10 depot | energy 7
+EV 6: depot 6 28 4 depot | energy 7
+EV 7: depot 21 3 17 depot | energy 7
+EV 8: depot 18 27 12 depot | energy 7
+EV 9: depot 29 24 8 depot | energy 7
+Fleet energy 70 battery excess 0
+Best found
+EV 0: depot 13 22 5 depot | energy 7
+EV 1: depot 14 19 7 depot | energy 7
+EV 2: depot 15 30 1 depot | energy 7
+EV 3: depot 20 11 9 depot | energy 7
+EV 4: depot 16 23 25 depot | energy 7
+EV 5: depot 26 2 10 depot | energy 7
+EV 6: depot 6 28 4 depot | energy 7
+EV 7: depot 21 3 17 depot | energy 7
+EV 8: depot 18 27 12 depot | energy 7
+EV 9: depot 29 24 8 depot | energy 7
+Fleet energy 70 battery excess 0

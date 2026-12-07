@@ -1,0 +1,3 @@
+BFS visits 0 1 | explored 2 | No route
+DFS visits 0 1 | explored 2 | No route
+BFS guarantees the fewest edges.

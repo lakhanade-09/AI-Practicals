@@ -1,0 +1,8 @@
+Start -> Distribute invitations
+Confirm speaker -> Distribute invitations
+Distribute invitations -> Prepare event
+Start -> Install equipment
+Install equipment -> Prepare event
+Ready together: [Confirm speaker] [Install equipment]
+Ready together: [Distribute invitations]
+Ready together: [Prepare event]

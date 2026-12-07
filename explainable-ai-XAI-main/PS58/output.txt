@@ -1,0 +1,7 @@
+Subject 0 slot 1
+Subject 1 slot 3
+Subject 2 slot 2
+Subject 3 slot 1
+Subject 4 slot 3
+Subject 5 slot 2
+Conflicts 0

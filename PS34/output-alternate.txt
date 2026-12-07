@@ -1,0 +1,4 @@
+Initial
+Sites (4,1) (4,4) (1,7) | coverage 100.0% | sensors 3
+Best found
+Sites (4,4) | coverage 100.0% | sensors 1

@@ -1,0 +1,4 @@
+Initial
+LR 0.08 | layers 2 | neurons 4 | batch 4 | validation 75.0%
+Best found
+LR 0.16 | layers 2 | neurons 5 | batch 1 | validation 100.0%

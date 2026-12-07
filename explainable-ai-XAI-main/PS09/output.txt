@@ -1,0 +1,4 @@
+Pick package at A
+Carry package to loading area
+Place package on vehicle
+Goal achieved

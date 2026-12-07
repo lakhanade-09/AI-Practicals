@@ -1,0 +1,7 @@
+Pipe 0-1 cost 2
+Pipe 1-2 cost 2
+Pipe 2-3 cost 2
+Pipe 3-4 cost 2
+Pipe 4-5 cost 2
+Pipe 5-6 cost 2
+Installation cost 12

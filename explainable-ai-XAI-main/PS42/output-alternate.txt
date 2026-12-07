@@ -1,0 +1,2 @@
+Initial best: 30.00 degrees | 7.8785 kWh
+Optimized tilt: 30.00 degrees | 7.8785 kWh

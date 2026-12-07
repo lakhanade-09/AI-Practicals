@@ -1,0 +1,12 @@
+Initial
+Signal 1 green 19 s
+Signal 2 green 43 s
+Signal 3 green 28 s
+Signal 4 green 22 s
+Average wait 9.411 s
+Best found
+Signal 1 green 43 s
+Signal 2 green 23 s
+Signal 3 green 37 s
+Signal 4 green 22 s
+Average wait 6.707 s

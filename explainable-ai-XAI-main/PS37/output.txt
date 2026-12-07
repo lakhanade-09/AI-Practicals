@@ -1,0 +1,45 @@
+Initial
+Task 0 -> VM 2
+Task 1 -> VM 4
+Task 2 -> VM 6
+Task 3 -> VM 6
+Task 4 -> VM 1
+Task 5 -> VM 5
+Task 6 -> VM 2
+Task 7 -> VM 8
+Task 8 -> VM 3
+Task 9 -> VM 4
+Task 10 -> VM 2
+Task 11 -> VM 7
+Task 12 -> VM 0
+Task 13 -> VM 2
+Task 14 -> VM 2
+Task 15 -> VM 3
+Task 16 -> VM 7
+Task 17 -> VM 7
+Task 18 -> VM 2
+Task 19 -> VM 2
+Active 9 | CPU 46.3% RAM 46.3% (active pool) | imbalance 552 | overload 14
+Capacity exceeded: infeasible candidate
+Best found
+Task 0 -> VM 4
+Task 1 -> VM 0
+Task 2 -> VM 0
+Task 3 -> VM 7
+Task 4 -> VM 2
+Task 5 -> VM 6
+Task 6 -> VM 9
+Task 7 -> VM 1
+Task 8 -> VM 7
+Task 9 -> VM 6
+Task 10 -> VM 1
+Task 11 -> VM 4
+Task 12 -> VM 8
+Task 13 -> VM 5
+Task 14 -> VM 2
+Task 15 -> VM 3
+Task 16 -> VM 1
+Task 17 -> VM 9
+Task 18 -> VM 8
+Task 19 -> VM 5
+Active 10 | CPU 41.7% RAM 41.7% (active pool) | imbalance 52 | overload 0

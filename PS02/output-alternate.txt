@@ -1,0 +1,41 @@
+X plays (4,4)
+....
+....
+....
+...X
+O plays (4,2)
+....
+....
+....
+.O.X
+X plays (3,4)
+....
+....
+...X
+.O.X
+O plays (2,4)
+....
+...O
+...X
+.O.X
+X plays (1,4)
+...X
+...O
+...X
+.O.X
+O plays (4,1)
+...X
+...O
+...X
+OO.X
+X plays (4,3)
+...X
+...O
+...X
+OOXX
+O plays (3,3)
+...X
+...O
+..OX
+OOXX
+O wins

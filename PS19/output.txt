@@ -1,0 +1,4 @@
+Job 0 machine 0 [0,2)
+Job 0 machine 1 [2,5)
+Job 1 machine 1 [0,2)
+Job 1 machine 0 [2,3)

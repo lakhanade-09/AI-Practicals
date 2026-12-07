@@ -1,0 +1,20 @@
+Initial
+Employee 0 task 3
+Employee 1 task 4
+Employee 2 task 0
+Employee 3 task 6
+Employee 4 task 7
+Employee 5 task 2
+Employee 6 task 5
+Employee 7 task 1
+Productivity 54
+Best found
+Employee 0 task 4
+Employee 1 task 7
+Employee 2 task 1
+Employee 3 task 0
+Employee 4 task 6
+Employee 5 task 3
+Employee 6 task 2
+Employee 7 task 5
+Productivity 80

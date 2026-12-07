@@ -1,0 +1,2 @@
+OPEN | CLOSED (0,0)
+No path

@@ -1,0 +1,14 @@
+Initial
+Area 0 A 2 B 6 demand 8
+Area 1 A 5 B 4 demand 9
+Area 2 A 5 B 2 demand 7
+Area 3 A 7 B 3 demand 10
+Area 4 A 1 B 5 demand 6
+Energy 252.60
+Best found
+Area 0 A 5 B 3 demand 8
+Area 1 A 5 B 4 demand 9
+Area 2 A 4 B 3 demand 7
+Area 3 A 5 B 5 demand 10
+Area 4 A 3 B 3 demand 6
+Energy 212.00

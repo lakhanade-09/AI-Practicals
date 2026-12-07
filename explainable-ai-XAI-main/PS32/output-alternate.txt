@@ -1,0 +1,4 @@
+Initial
+Mask 01001010011000100101 | features 8 | validation 100.0% | all features 100.0%
+Best found
+Mask 00100000000000000000 | features 1 | validation 100.0% | all features 100.0%

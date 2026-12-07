@@ -1,0 +1,14 @@
+Initial
+Generator 0: 6 MW
+Generator 1: 22 MW
+Generator 2: 25 MW
+Generator 3: 25 MW
+Generator 4: 12 MW
+Total 90 MW | cost 289.56
+Best found
+Generator 0: 22 MW
+Generator 1: 10 MW
+Generator 2: 17 MW
+Generator 3: 25 MW
+Generator 4: 16 MW
+Total 90 MW | cost 269.96

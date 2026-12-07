@@ -1,0 +1,1 @@
+Mask 10001101010100001100 | features 8 | validation 91.7% | all features 66.7%

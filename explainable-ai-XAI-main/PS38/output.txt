@@ -1,0 +1,4 @@
+Initial
+Sensors (2,4) (6,6) (1,5) (2,8) | covered 64/100 = 64%
+Best found
+Sensors (7,7) (2,2) (7,2) (2,7) | covered 100/100 = 100%

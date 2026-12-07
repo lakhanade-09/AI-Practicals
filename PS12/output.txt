@@ -1,0 +1,8 @@
+Book venue -> Distribute invitations
+Confirm speaker -> Distribute invitations
+Distribute invitations -> Prepare event
+Book venue -> Install equipment
+Install equipment -> Prepare event
+Ready together: [Book venue] [Confirm speaker]
+Ready together: [Distribute invitations] [Install equipment]
+Ready together: [Prepare event]

@@ -1,0 +1,10 @@
+Delivery 0 vehicle 0 time 0
+Delivery 1 vehicle 0 time 1
+Delivery 2 vehicle 1 time 0
+Delivery 3 vehicle 1 time 1
+Delivery 4 vehicle 2 time 0
+Delivery 5 vehicle 2 time 1
+Delivery 6 vehicle 3 time 0
+Delivery 7 vehicle 3 time 1
+Delivery 8 vehicle 4 time 0
+Delivery 9 vehicle 4 time 1
